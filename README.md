@@ -1,6 +1,6 @@
 # Data Prakiraan Cuaca Terbuka BMKG
 
-Data Prakiraan Cuaca Terbuka BMKG telah tersedia di portal https://data.bmkg.go.id/prakiraan-cuaca dengan format JSON. Berikut kode baris pemrograman PHP yang digunakan dalam mengolah data prakiraan cuaca tersebut.
+Data Prakiraan Cuaca Terbuka BMKG telah tersedia di portal https://www.bmkg.go.id/data/prakiraan-cuaca dengan format JSON. Berikut kode baris pemrograman PHP yang digunakan dalam mengolah data prakiraan cuaca tersebut.
 
 ## Mengolah Data JSON Prakiraan Cuaca
 
@@ -8,7 +8,7 @@ Data Prakiraan Cuaca Terbuka BMKG telah tersedia di portal https://data.bmkg.go.
 ```php
 <?php
 // Get API URL
-$api_url = "https://api.bmkg.go.id/publik/prakiraan-cuaca?adm4=31.71.01.1001";
+$api_url = "https://www.bmkg.go.id/publik/cuaca/31.71.01.1001";
 $response_body = @file_get_contents($api_url);
 
 // Check if fail
